@@ -3,7 +3,7 @@
 
 
 * Os usuários devem poder se cadastrar no site.
-* O cadastro deve exigir informações básicas, como nome, e-mail e senha.
+* O cadastro deve exigir informações básicas, como nome, e-mail, senha e cpf.
 * Deve haver validação de e-mail único para evitar duplicatas.
 
 ### Critérios de Aceite
