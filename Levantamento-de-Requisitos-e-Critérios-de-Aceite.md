@@ -30,27 +30,27 @@
 
 * Os usuários logados devem poder comprar ingressos para shows disponíveis.
 * Deve haver uma lista de shows disponíveis para compra.
-* Os usuários devem selecionar o show desejado e a quantidade de ingressos.
-* Deve ser possível visualizar o total a ser pago.
+* Os usuários devem selecionar o show desejado e a **quantidade de ingressos**.
+*** Deve ser possível visualizar o total a ser pago.**
 
 
 ### Critérios de Aceite
 
-* Os usuários podem adicionar ingressos ao carrinho e finalizar a compra com sucesso.
-* A quantidade de ingressos disponíveis é atualizada após a compra.
+* Os usuários podem realizar a compra de ingresso.
+* **A quantidade de ingressos disponíveis é atualizada após a compra.**
 
 # Pagamento
 
 ### Requisitos
 
 * O site deve integrar-se a um serviço de pagamento para processar transações.
-* Os usuários devem poder escolher entre diferentes métodos de pagamento (cartão de crédito, PayPal, etc.).
+* Os usuários devem poder escolher entre diferentes métodos de pagamento (cartão de crédito e boleto).
 * Deve haver confirmação de pagamento após a conclusão da transação
 
 ### Critérios de Aceite
 
 * Os usuários podem escolher um método de pagamento e concluir com sucesso a transação. 
-* O sistema registra com precisão os pagamentos realizados.
+* O sistema registra os pagamentos realizados.
 
 
 # Visualização de Ingressos
@@ -67,20 +67,6 @@
 * Os usuários podem visualizar seus ingressos após a compra.
 * Os ingressos exibidos são precisos e correspondem às compras realizadas.
 
-
-# Gestão de Conta
-
-### Requisitos
-
-* Os usuários devem poder editar suas informações de perfil.
-* Deve haver uma opção para alterar a senha.
-* Os usuários podem visualizar o histórico de compras.
-
-### Critérios de Aceite
-
-* Os usuários podem atualizar suas informações de perfil com sucesso.
-* A alteração de senha é efetuada com sucesso
-* O histórico de compras é exibido corretamente.
 
 
 
